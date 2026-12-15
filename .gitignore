@@ -1,0 +1,14 @@
+# Large render outputs and local caches
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.ass
+__pycache__/
+.venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
