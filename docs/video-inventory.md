@@ -34,6 +34,12 @@ From Dream to Drive/
 
 The original Windows computer has eight Season 1 videos in `D:\channel\Season 1 Final` and a corrected Season 2 Episode 1 video in `D:\channel\Season 2 Episode 1`. These paths describe the source workstation only; cloud agents cannot assume access to them.
 
-The user previously requested deletion of a Season 2 Final folder; that deletion was blocked. Do not upload that folder or treat its older videos as final without checking with the user. The current Season 2 Episode 2 deliverables are its script and 12 numbered images; a video has not been requested in that turn.
+The user subsequently requested uploading all previous videos and references. Older exports are stored in [Previous Video Versions](https://drive.google.com/drive/folders/1Wa-d9yoVkAxqNTZw8BvsUnMWJ5FZVOA-); they are archival versions rather than current finals. The current Season 2 Episode 2 deliverables are its script and 12 numbered images.
+
+### Reference artwork
+
+[References folder](https://drive.google.com/drive/folders/1azKvcqfa3TZbO-JY6Fx7n5J1p82KlEuG) contains the main character images and reference-artwork archives. Each archive preserves source folder paths. The archives include earlier concepts and drafts, so use `references/characters/` in this repository as the character authority.
+
+See `docs/archive-upload-receipts.json` for per-file upload results and URLs. Byte-identical local video copies are stored only once in Drive.
 
 For future uploads, inventory exact files and ask about ambiguous versions. Record each verified Drive file name and link here after upload.
